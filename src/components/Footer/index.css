@@ -1,0 +1,6 @@
+.footer-container{
+    height: 300px;
+    width: 100vw;
+    background-color: green;
+    position: fixed;
+}

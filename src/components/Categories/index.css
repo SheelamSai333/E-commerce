@@ -1,0 +1,33 @@
+.categories-container {
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  width: 200px;
+  
+  height: 400px; /* Fixed height */
+  overflow-y:scroll; /* Enable vertical scroll */
+}
+.categories-container h3{
+color: #088c03;
+}
+.category-list {
+  list-style: none;
+  padding: 0;
+}
+
+.category-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.category-item:hover {
+  background: #f2f2f2;
+}
+
+.category-item.active {
+  background: #22c55e; /* Green */
+  color: white;
+  font-weight: bold;
+}

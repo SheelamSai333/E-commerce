@@ -1,0 +1,25 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    background-color: #D8D8D8;
+    padding: 8px 40px;
+}
+.navbar-img{
+    height: 60px;
+    width: 120px;
+    cursor: pointer;
+}
+.navbar-items-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.navbar-items{
+    margin: 10px;
+    font-size: 20px;
+    gap: 4px;
+}
+.logoutbtn{
+    cursor: pointer;
+}
